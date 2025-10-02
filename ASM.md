@@ -1,0 +1,1 @@
+This is the home page of the course ASM: Applied Statistical Modeling.
