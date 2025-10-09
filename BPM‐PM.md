@@ -23,13 +23,14 @@ This is the home page of the classes on Process Mining held by Andrea Vandin for
 
 ###  Extra material for a topic covered by Prof. Bruni: Mining Petri nets with the Alpha miner
   - [Notebook](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/BPM_PM/jupyter/jupyterNotebooks/PM_extra_PetriNets_AlphaMiner.ipynb) 
-[![Open In Colab](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/BPM_PM/jupyter/jupyterNotebooks/PM_extra_04PetriNets_AlphaMiner.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/BPM_PM/jupyter/jupyterNotebooks/PM_extra_PetriNets_AlphaMiner.ipynb)
+
 
 ###  Class 3: Mining Dependency graphs with the Heuristic miner
   - [Notebook](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/BPM_PM/jupyter/jupyterNotebooks/PM_03DependencyGraphs_HeuristicMiner.ipynb) 
-[![Open In Colab](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/BPM_PM/jupyter/jupyterNotebooks/PM_03DependencyGraphs_HeuristicMiner.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/BPM_PM/jupyter/jupyterNotebooks/PM_03DependencyGraphs_HeuristicMiner.ipynb)
 
 
 ###  Class 4: Conformance checking: how good is my model? How good is the log?
   - [Notebook](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/BPM_PM/jupyter/jupyterNotebooks/PM_04ConformanceChecking.ipynb) 
-[![Open In Colab](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/BPM_PM/jupyter/jupyterNotebooks/PM_04ConformanceChecking.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/BPM_PM/jupyter/jupyterNotebooks/PM_04ConformanceChecking.ipynb)
