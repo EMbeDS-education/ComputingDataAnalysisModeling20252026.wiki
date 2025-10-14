@@ -12,8 +12,7 @@ Please use the right-sidebar to navigate the pages of interest.
 
 **NOTE**: The course has limited seats; potential students from the PhD in AI should send an email to Prof.ssa Seghieri ([chiara.seghieri@santannapisa.it](mailto:chiara.seghieri@santannapisa.it)) to register for the course.
 
-**Description**: The course aims at providing students with a methodological and applied background on statistical models for analysing data with different types of response variables. The course has a practice-oriented approach with applications in the context of social sciences and practical examples using R software. The course focuses on linear regression, generalized linear models for binary, ordinal, and count responses, and multilevel models.
-The course assumes prior knowledge of the foundations of Probability and Inferential Statistics (point estimates, confidence intervals, and hypothesis testing).
+**Description**: The course aims to provide students with methodological and applied knowledge of statistical models for analyzing different types of response variables and data. In particular, the course will cover properties, estimation methods, and practical applications of the linear regression model, as well as generalized linear models for binary, ordinal, and count responses. Finally, the course includes a brief introduction to some of the main statistical techniques for multivariate data analysis, such as cluster analysis, principal component analysis, and factor analysis, through examples and real-world cases. The course adopts an application-oriented approach within the context of the social sciences. A preliminary knowledge of the fundamentals of Probability and Inferential Statistics is assumed.
 
 **Materials**: 
 Statistics / David Freedman, Robert Pisani (et al.), a copy is available at the Sant’Anna
@@ -72,7 +71,7 @@ Evaluation will be based on oral examination of the group project work.
     * [Assignment](): Commented R file to perform complete GLM Analysis (Poisson and overdispersed Poisson) on different databases.
 
 ### Class 7: 
-* [Slides on Multilevel Analysis and Random Effects]()
+* [Slides on Multivariate Data Analysis]()
 
 * Exercise on R: 
     * [Multilevel Toolkit]() | [Multilevel Toolkit Script]()
