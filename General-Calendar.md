@@ -9,6 +9,23 @@ The general calendar of the courses __is provided below__ (or will be made avail
 - The courses are planned to be run both in the first (end of 2025) and second (beginning of 2026) semesters of academic year 2025/2026
 
 
+## __ASM__
+
+ASM: Applied Statistical Modeling. Chiara Seghieri and Claudio Mazzi, 20h
+- First semester: 13.11.2025 - 09.12.2025, 20h (lectures and practicum), 4 weeks.
+
+
+__ASM Calendar:__
+
+| Date   | Time   | Topic (may change according to pace of classes)                              | Location               |
+|--------|--------|------------------------------------------------------------------------------|------------------------|
+| 03/11  | 15-17  | Introduction to the course and to linear regression                          | Maffi, Aula 3 l'EMbeDS |
+| 06/11  | 14-17  | Linear regression: model diagnostics, multiple linear regression             | Maffi, Aula 3 l'EMbeDS |
+| 12/11  | 14-17  | GLM introduction, logit model                                                | Maffi, Aula 3 l'EMbeDS |
+| 18/11  | 14-17  | Probit model, ordinal logit and probit                                       | Maffi, Aula 3 l'EMbeDS |
+| 21/11  | 14-17  | Poisson regression and other GLMs                                            | Maffi, Aula 3 l'EMbeDS |
+| 02/12  | 14-17  | Random effect models                                                         | Maffi, Aula 3 l'EMbeDS |
+| 09/12  | 14-17  | Recap and applications                                                       | Maffi, Aula 3 l'EMbeDS |
 
 
 ## __PDAI__
