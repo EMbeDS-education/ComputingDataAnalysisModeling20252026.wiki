@@ -31,8 +31,9 @@ You have four options:
    1. _[Optional - but highly suggested] It is convenient to install ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation_
         - Click on Select Kernel in the top right of Visual Studio Code. Pick Select Another Kernel, Python Environments, Create Python Environment, Venv .... 
         - Now pick the suggested Python installation. A virtual environment .venv should be installed. Now you can select it by clicking again in Select Another Kernel, Select a Python Environment, and pick .venv
-           - If no Python installation is suggested: then you it is likely that you do not have a python installation in your environment, and you should install it from here https://www.python.org/downloads/ 
-           - __In this course we used 3.14.0__
+           - If no Python installation is suggested: then you it is likely that you do not have a python installation in your environment, and you should install it 
+              - From here https://www.python.org/downloads/ 
+              - __In this course we used 3.14.0__
 
 
 ### Test your system - Case Visual Studio Code
