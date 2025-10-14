@@ -1,26 +1,33 @@
-This is the home page of the course ASM: Applied Statistical Modeling.
+This is the home page of the course **ASM: Applied Statistical Modeling**.
 
 Please use the right-sidebar to navigate the pages of interest.
 
-Instructors:
+**Instructors**: 
+- Prof.ssa Chiara Seghieri (chiara.seghieri@santannapisa.it), 
+- Claudio Mazzi (claudio.mazzi@santannapisa.it) 
 
-Prof.ssa Chiara Seghieri ([chiara.seghieri@santannapisa.it](mailto:chiara.seghieri@santannapisa.it)),
-Claudio Mazzi ([claudio.mazzi@santannapisa.it](mailto:claudio.mazzi@santannapisa.it))
-Language: English
+**Language**: English
 
-Duration: Nov-Dec 2025, 20h.
+**Duration**: Nov-Dec 2025, 20h.
 
-NOTE: The course has limited seats; potential students from the PhD in AI should send an email to Prof.ssa Seghieri ([chiara.seghieri@santannapisa.it](mailto:chiara.seghieri@santannapisa.it)) to register for the course.
+**NOTE**: The course has limited seats; potential students from the PhD in AI should send an email to Prof.ssa Seghieri ([chiara.seghieri@santannapisa.it](mailto:chiara.seghieri@santannapisa.it)) to register for the course.
 
-Description: The course aims to provide students with methodological and applied background on statistical models for analysing data with different types of response variables. The course has a practice-oriented approach with applications in the context of social sciences and practical examples using R software. The course focuses on linear regression, generalized linear models for binary, ordinal, and count responses, and multilevel models. The course assumes prior knowledge of the foundations of Probability and Inferential Statistics (point estimates, confidence intervals, and hypothesis testing).
+**Description**: The course aims at providing students with a methodological and applied background on statistical models for analysing data with different types of response variables. The course has a practice-oriented approach with applications in the context of social sciences and practical examples using R software. The course focuses on linear regression, generalized linear models for binary, ordinal, and count responses, and multilevel models.
+The course assumes prior knowledge of the foundations of Probability and Inferential Statistics (point estimates, confidence intervals, and hypothesis testing).
 
-Materials: Statistics / David Freedman, Robert Pisani (et al.), a copy is available at the Sant’Anna library.
-Lohr, S. L. (2021). Sampling: design and analysis. Chapman and Hall/CRC.
-James, Gareth, et al. An introduction to statistical learning. Vol. 112. New York: Springer, 2013.
+**Materials**: 
+Statistics / David Freedman, Robert Pisani (et al.), a copy is available at the Sant’Anna
+library.<br/>
+Lohr, S. L. (2021). Sampling: design and analysis. Chapman and Hall/CRC.<br/>
+James, Gareth, et al. An introduction to statistical learning. Vol. 112. New York: Springer, 2013.<br/>
 Slides and other support materials for this course will be made available through this repository; see links in the right-sidebar.
 
-Attendance: We expect lectures and practicum sessions to be held in person.
+**Attendance**:
+We expect lectures and practicum sessions to be held in person.
 
+**Evaluation**
 Evaluation will be based on oral examination of the group project work.
 
-Prerequisites: A working knowledge of probability and descriptive statistics.
+
+
+**Prerequisites**: A working knowledge of probability and descriptive statistics.
