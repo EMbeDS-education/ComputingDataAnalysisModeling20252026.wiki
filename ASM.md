@@ -44,7 +44,7 @@ Evaluation will be based on oral examination of the group project work.
 * [Slides on Linear Regression]()
 
 * Exercise on R: 
-    * [Linear Regression Toolkit]()
+    * [Linear Regression Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/1_Linear_Regression_Toolkit.pdf)
     * [Walmart Database for assignment]() - [Walmart columns description]()
     * [Assignment]()
 
