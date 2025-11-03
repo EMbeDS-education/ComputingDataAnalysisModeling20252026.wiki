@@ -45,7 +45,7 @@ Evaluation will be based on oral examination of the group project work.
 
 * Exercise on R: 
     * [Linear Regression Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/1_Linear_Regression_Toolkit.pdf)
-    * [Walmart Database for assignment]() - [Walmart columns description]()
+    * [Walmart Database for assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/Walmart_Sales.csv) - [Walmart columns description](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/Walmart_col_description.pdf)
     * [Assignment]()
 
 ### Class 3-4: 
@@ -81,4 +81,4 @@ Evaluation will be based on oral examination of the group project work.
 
 
 ### Toolkit Database
-* At this [link](), you will find all the databases covered in the different toolkits, along with the corresponding documentation. The directory also contains other databases that you can use to practice your skills or prepare your project for the final exam.
+* At this [link](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/tree/main/ASM), you will find all the databases covered in the different toolkits, along with the corresponding documentation. The directory also contains other databases that you can use to practice your skills or prepare your project for the final exam.
