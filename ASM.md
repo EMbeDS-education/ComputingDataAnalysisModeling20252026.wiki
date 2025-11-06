@@ -46,7 +46,6 @@ Evaluation will be based on oral examination of the group project work.
 * Exercise on R: 
     * [Linear Regression Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/1_Linear_Regression_Toolkit.pdf)
     * [Walmart Database for assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/Walmart_Sales.csv) - [Walmart columns description](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/Walmart_col_description.pdf)
-    * [Assignment]()
 
 ### Class 3-4: 
 * [Slides on Generalized Linear Models]()
@@ -54,7 +53,6 @@ Evaluation will be based on oral examination of the group project work.
 * Exercise on R: 
     * [GLM Toolkit - 1]() | [R-Studio file]()
     * [Spotify Database for assignment]() - [Spotify Database description](): Data were scaled and balanced to provide better performance in the regression model. | [Original Spotify db]()
-    * [Assignment](): Commented R file to perform complete Logit, Probit, Ordinal Logit, and Multinomial Logit Analysis on different databases.
 
 ### Class 5: 
 * [Slides on Ordinal Logit]()
@@ -68,7 +66,6 @@ Evaluation will be based on oral examination of the group project work.
 * Exercise on R: 
     * [GLM Toolkit - 2]() | [Script: GLM Toolkit - 2]()
     * [NYC Bicycle Database for assignment]() | [Documentation]()
-    * [Assignment](): Commented R file to perform complete GLM Analysis (Poisson and overdispersed Poisson) on different databases.
 
 ### Class 7: 
 * [Slides on Multivariate Data Analysis]()
