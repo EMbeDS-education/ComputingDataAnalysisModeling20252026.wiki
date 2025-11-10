@@ -39,7 +39,7 @@ __PDAI 1__
 
 | Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
 |---|---|---|---|---|
-|1 |MON 17/11/25| ~~14:00-16:00 2 hours~~14:00-17:00 3 hours| Introduction <br> Console I/O & Variables & Data types & operations| Boyl, Sala Conferenze|
+|1 |MON 17/11/25| ~~14:00-16:00 2 hours~~<br/>14:00-17:00 3 hours| Introduction <br> Console I/O & Variables & Data types & operations| Boyl, Sala Conferenze|
 |2 |~~THU 20/11/25~~<br/>FRI 21/11/25| ~~15:00-18:00~~<br/>16:00-19:00, 3 hours| Collections & First taste of plots | Boyl, Talento all'opera |
 |3 |MON 24/11/25| 14:00-17:00, 3 hours| Control statements (if, loops) <br> CSV manipulation of COVID-19 data | Sede centrale, Aula 3|
 |4 |THU 27/11/25| 14:00-17:00, 3 hours| Functions <br> Creation of wordclouds from online news | Boyl, Talento all'opera |
