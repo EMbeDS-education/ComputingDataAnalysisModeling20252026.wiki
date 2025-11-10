@@ -39,10 +39,10 @@ __PDAI 1__
 
 | Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
 |---|---|---|---|---|
-|1 |MON 17/11/25| 14:00-16:00 2 hours| Introduction <br> Console I/O & Variables | Boyl, Sala Conferenze|
-|2 |~~THU 20/11/25~~<br/>FRI 21/11/25| ~~15:00-18:00~~<br/>16:00-19:00, 3 hours| Data types & operations | Boyl, Talento all'opera |
-|3 |MON 24/11/25| 14:00-17:00, 3 hours| Collections & First taste of plots | Sede centrale, Aula 3|
-|4 |THU 27/11/25| 14:00-17:00, 3 hours| Control statements (if, loops) <br> CSV manipulation of COVID-19 data | Boyl, Talento all'opera |
-|5 |MON 01/12/25| 14:00-17:00, 3 hours| Functions <br> Creation of wordclouds from online news | Maffi, Aula 1 |
-|6 |WED 03/12/25| 14:00-17:00, 3 hours| Modules & Exceptions & OOP <br> Applications to economic ABM models | Centrale, Aula 3|
-|7 |FRI 05/12/25| 14:00-17:00, 3 hours| Brief intro to <br> Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Maffi, Aula 1 |
+|1 |MON 17/11/25| 14:00-17:00 3 hours| Introduction <br> Console I/O & Variables & Data types & operations| Boyl, Sala Conferenze|
+|2 |~~THU 20/11/25~~<br/>FRI 21/11/25| ~~15:00-18:00~~<br/>16:00-19:00, 3 hours| Collections & First taste of plots | Boyl, Talento all'opera |
+|3 |MON 24/11/25| 14:00-17:00, 3 hours| Control statements (if, loops) <br> CSV manipulation of COVID-19 data | Sede centrale, Aula 3|
+|4 |THU 27/11/25| 14:00-17:00, 3 hours| Functions <br> Creation of wordclouds from online news | Boyl, Talento all'opera |
+|5 |MON 01/12/25| 14:00-17:00, 3 hours| Modules & Exceptions & OOP <br> Applications to economic ABM models | Maffi, Aula 1 |
+|6 |WED 03/12/25| 14:00-17:00, 3 hours| Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Centrale, Aula 3|
+|7 |FRI 05/12/25| 14:00-17:00, 2 hours| Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Maffi, Aula 1 |
