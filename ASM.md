@@ -41,7 +41,7 @@ Evaluation will be based on oral examination of the group project work.
 * [Introduction to Applied Statistical Modelling](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/1_Introduction%20to%20Statistics.pdf): General information about the course, final exam, and introduction to the theoretical statistical background
 
 ### Class 1-2: 
-* [Slides on Linear Regression]()
+* [Slides on Linear Regression](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/2-Linear%20Regression.pdf)
 
 * Exercise on R: 
     * [Linear Regression Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/1_Linear_Regression_Toolkit.pdf)
