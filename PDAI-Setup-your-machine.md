@@ -13,7 +13,7 @@ You have four options:
 
 ## Install Visual Studio Code (VSC, Option 1 - SUGGESTED)
 1. You may have to visit the download page of Python, and install it https://www.python.org/downloads/
-1. Visit the download page of Visual Studio Code https://code.visualstudio.com/Download
+1. Visit the download page of Visual Studio Code (VSC) https://code.visualstudio.com/Download
 1. Download and install the right distribution
 1. Open Visual Studio Code, 
    1. Click on Extensions (the for squares in the picture), write `@recommended:languages` (with no spaces before and after) 
