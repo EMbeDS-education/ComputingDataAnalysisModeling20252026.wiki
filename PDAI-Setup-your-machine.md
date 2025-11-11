@@ -37,7 +37,7 @@ You have four options:
    - A virtual environment is just a copy of your Python installation. Working in a virtual environment preserves your python installation
 
 ### Test your system - Case Visual Studio Code
-1. Open Visual Studio Code, 
+1. Open Visual Studio Code, open a folder (that will be used as workspace)
 2. Click on `New File`, and select `Jupyter Notebook`. This will create a new file `.ipynb`
    - ![A screenshot of VSC](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2025/main/vsc.png)
 
