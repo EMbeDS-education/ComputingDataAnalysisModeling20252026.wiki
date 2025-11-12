@@ -50,7 +50,7 @@ Evaluation will be based on oral examination of the group project work.
 
 
 ### Class 3-4: 
-* [Slides on Generalized Linear Models]()
+* [Slides on Generalized Linear Models](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/3-GLM.pdf)
 
 * Exercise on R: 
     * [GLM Toolkit - 1]() | [R-Studio file]()
