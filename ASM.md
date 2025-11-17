@@ -57,13 +57,13 @@ Evaluation will be based on oral examination of the group project work.
     * [Spotify Database for assignment]() - [Spotify Database description](): Data were scaled and balanced to provide better performance in the regression model. | [Original Spotify db]()
 
 ### Class 5: 
-* [Slides on Ordinal Logit]()
+* [Slides on Ordinal Logit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/4_ordinalogitmodel.pdf)
 
 * Exercise on R: 
     * GLM Toolkit - 1: Reference and assignment on Ordinal Logit are the same as GLM Toolkit 1 (Class 3-4)
 
 ### Class 6: 
-* [Slides on Poisson Regression]()
+* [Slides on Poisson Regression](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/5-poisson.pdf)
 
 * Exercise on R: 
     * [GLM Toolkit - 2]() | [Script: GLM Toolkit - 2]()
@@ -77,6 +77,8 @@ Evaluation will be based on oral examination of the group project work.
     * [Database]() | [Documentation]()
 
 ### Final Exam 
+* [Slides](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/ASM1_final%20assignment.pptx)
+* [Paper](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/Durante_2017_UNPACKING%20SOCIAL%20CAPITAL.pdf) 
 
 
 ### Toolkit Database
