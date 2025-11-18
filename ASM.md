@@ -53,8 +53,8 @@ Evaluation will be based on oral examination of the group project work.
 * [Slides on Generalized Linear Models](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/3-GLM.pdf)
 
 * Exercise on R: 
-    * [GLM Toolkit - 1](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/2_Generalized_Linear_Model.pdf) | [R-Studio file]()
-    * [Spotify Database for assignment]() - [Spotify Database description](): Data were scaled and balanced to provide better performance in the regression model. | [Original Spotify db]()
+    * [GLM Toolkit - 1](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/2_Generalized_Linear_Model.pdf) | [R-Studio file]() | [DB_1](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/heart.csv) | [DB_2](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/wine_quality.csv) | [DB_3](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/multinomial_logit_nation.csv) -documentation at this [link](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/tree/main/ASM)
+    * [Spotify Database for assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/spotify_data_new.csv) - [Spotify Database description](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/spotify_doc.pdf): Data were scaled and balanced to provide better performance in the regression model. | [Original Spotify db](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/spotify_data.csv)
 
 ### Class 5: 
 * [Slides on Ordinal Logit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/4_ordinalogitmodel.pdf)
