@@ -53,7 +53,7 @@ Evaluation will be based on oral examination of the group project work.
 * [Slides on Generalized Linear Models](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/3-GLM.pdf)
 
 * Exercise on R: 
-    * [GLM Toolkit - 1]() | [R-Studio file]()
+    * [GLM Toolkit - 1](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/2_Generalized_Linear_Model.pdf) | [R-Studio file]()
     * [Spotify Database for assignment]() - [Spotify Database description](): Data were scaled and balanced to provide better performance in the regression model. | [Original Spotify db]()
 
 ### Class 5: 
@@ -66,7 +66,7 @@ Evaluation will be based on oral examination of the group project work.
 * [Slides on Poisson Regression](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/5-poisson.pdf)
 
 * Exercise on R: 
-    * [GLM Toolkit - 2]() | [Script: GLM Toolkit - 2]()
+    * [GLM Toolkit - 2](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/3_Generalized_Linear_Model_Poisson.pdf) | [Script: GLM Toolkit - 2]()
     * [NYC Bicycle Database for assignment]() | [Documentation]()
 
 ### Class 7: 
