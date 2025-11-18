@@ -54,6 +54,7 @@ Evaluation will be based on oral examination of the group project work.
 
 * Exercise on R: 
     * [GLM Toolkit - 1](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/2_Generalized_Linear_Model.pdf) | [R-Studio file]() | [db GLM-1](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/heart.csv) | [db Ordinal Logit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/wine_quality.csv) | [db Multinomial Logit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/multinomial_logit_nation.csv) - documentation at this [link](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/tree/main/ASM)
+    * [R-Studio baseline file](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/GLM_baseline.R)
     * [Spotify Database for assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/spotify_data_new.csv) - [Spotify Database description](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/spotify_doc.pdf): Data were scaled and balanced to provide better performance in the regression model. | [Original Spotify db](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/spotify_data.csv)
 
 ### Class 5: 
