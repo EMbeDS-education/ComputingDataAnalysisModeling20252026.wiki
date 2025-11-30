@@ -50,7 +50,7 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
        * Files imported by the main jupyter notebook to be put in the same folder of the main file (_they are actually downloaded by the code itself. No need to do anything):
          * [Imported Python file](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/PDAI/jupyter/jupyterNotebooks/test_import_py.py)
        * Files imported by the main jupyter notebook to be put in a folder named _otherpath_ placed in the same folder of the main file (_they are actually downloaded and movide by the code itself. No need to do anything).
-           * [Imported Python file](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/PDAI/jupyter/jupyterNotebooks/otherpath/test_import_py_Copy1.py)
+           * [Imported Python file](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/PDAI/jupyter/jupyterNotebooks/otherpath/test_import_py_nested.py)
     * [Assignments](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/assignments/05ModulesExceptionsAndOOP_Assignments.ipynb) 
  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/05ModulesExceptionsAndOOP_Assignments.ipynb)
 * [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/kahoot/PDAI_M1_5.xlsx)
