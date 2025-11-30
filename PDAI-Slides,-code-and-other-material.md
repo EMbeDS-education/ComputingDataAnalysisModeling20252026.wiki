@@ -42,7 +42,6 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/04Functions_Assignments.ipynb)
     * Cool Assignment :sunglasses: : [Reviews of The CaPythonE Restaurant](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/assignments/04Functions_TheCaPythone_Assignments.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/04Functions_TheCaPythone_Assignments.ipynb)
        - We suggest you to do the first 2 or 3 assignments from the first set, then focus on this with our live help, then complete the others at home
-* [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/kahoot/PDAI_M1_4.xlsx)
 
 ### Class 5:
 * Jupyter notebooks: 
