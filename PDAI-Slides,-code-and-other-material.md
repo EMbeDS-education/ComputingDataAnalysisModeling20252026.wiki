@@ -48,7 +48,7 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
 * Jupyter notebooks: 
     * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/PDAI/jupyter/jupyterNotebooks/05ModulesExceptionsAndOOP.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/05ModulesExceptionsAndOOP.ipynb)
-       * Files imported by the main jupyter notebook to be put in the same folder of the main file.
+       * Files imported by the main jupyter notebook to be put in the same folder of the main file (_they are actually downloaded by the code itself. No need to do anything).
          * [Imported Python file](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/PDAI/jupyter/jupyterNotebooks/test_import_py.py)
          * [Imported Jupyter notebook](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/PDAI/jupyter/jupyterNotebooks/test_import_nb.ipynb)
        * Files imported by the main jupyter notebook to be put in a folder named _otherpath_ placed in the same folder of the main file.
