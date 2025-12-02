@@ -57,12 +57,12 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
 
 ### Classes 6 and 7:
 * Jupyter notebooks: 
-  * [Course closing](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/PDAI/jupyter/jupyterNotebooks/06Course_closing.ipynb) 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/06Course_closing.ipynb)  
-  * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/PDAI/jupyter/jupyterNotebooks/06NumPy_Pandas.ipynb) 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/06NumPy_Pandas.ipynb)
-  * [Assignments](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/assignments/06NumPy_Pandas_Assignments) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/06NumPy_Pandas_Assignments.ipynb)
-* [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/kahoot/PDAI_M1_6.xlsx)
+  * [Course closing](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/PDAI/jupyter/jupyterNotebooks/0607Course_closing.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/0607Course_closing.ipynb)  
+  * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/PDAI/jupyter/jupyterNotebooks/0607NumPy_Pandas.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/0607NumPy_Pandas.ipynb)
+  * [Assignments](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/assignments/06NumPy_Assignments.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/06NumPy_Assignments.ipynb)
+
 
 
 
