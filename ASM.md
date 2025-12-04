@@ -71,6 +71,7 @@ Evaluation will be based on oral examination of the group project work.
     * [NYC Bicycle Database for assignment]() | [Documentation]()
 
 ### Class 7: 
+* [Raw code for in-class exercise](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/TITANIC_raw.R) | [Titanic related db](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/Titanic_db.csv)
 * [Slides on Multivariate Data Analysis]()
 
 * Exercise on R: 
