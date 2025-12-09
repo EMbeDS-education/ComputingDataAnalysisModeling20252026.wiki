@@ -72,7 +72,7 @@ Evaluation will be based on oral examination of the group project work.
 
 ### Class 7: 
 * [Raw code for in-class exercise](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/TITANIC_raw.R) | [Titanic db](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/TITANIC.xlsx)
-* [Slides on Multivariate Data Analysis]()
+* [Slides on Multivariate Data Analysis](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/6_Multivariate%20analysis.pdf)
 
 * Exercise on R: 
     * [Multilevel Toolkit]() | [Multilevel Toolkit Script]()
