@@ -75,8 +75,9 @@ Evaluation will be based on oral examination of the group project work.
 * [Slides on Multivariate Data Analysis](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/6_Multivariate%20analysis.pdf) | [Extra Material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/AdM_cap5_cap6_.pdf)
 
 * Exercise on R: 
-    * [Multilevel Toolkit]() | [Multilevel Toolkit Script]()
-    * [Database]() | [Documentation]()
+    * [Multilevel Toolkit]() | [Multilevel Toolkit Script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/Multivariate_toolkit.R)
+    * [Database 1 - Survey PS](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/DATA_PS.dta) | [Documentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/questionario%20id%20monitor%20semplificato.doc)
+    * [Database 2 - PCA Breast Cancer](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/WDBC.csv) | [Documentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/WDBC.doc)
 
 ### Final Exam 
 * [Slides](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/ASM1_final%20assignment.pptx)
