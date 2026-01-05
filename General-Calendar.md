@@ -56,6 +56,6 @@ __PDAI 2__
 |3 |FRI 13/02/26| 15:00-18:00, 3 hours| Pre-processing & EDA & Project work | Maffi, Aula 3 L'EMbeDS|
 |4 |MON 16/02/26| 15:00-18:00, 2 hours| Unsupervised ML & Project work | Maffi, Aula 3 L'EMbeDS |
 |5 |TUE 24/02/26| 15:00-18:00, 3 hours| Supervised ML & Project work | Maffi, Aula 3 L'EMbeDS |
-|6 |FRI 27/02/26| 15:00-18:00, 3 hours| Research-driven/advanced topics 1: Neural networks, Graph neural networks | Maffi, Aula 3 L'EMbeDS|
+|6 |FRI 27/02/26| 15:00-18:00, 3 hours| Research-driven/advanced topics 1: Neural networks, Graph neural networks & Project work | Maffi, Aula 3 L'EMbeDS|
 |7 |MON 02/03/26| 16:00-18:00, 2 hours| Research-driven/advanced topics 2: Generative AI and LLM | Maffi, Aula 3 L'EMbeDS |
 |7 |TUE 03/03/26| 16:00-18:00, 2 hours| Research-driven/advanced topics 2: Process-oriented Data Science - Process Mining | Maffi, Aula 3 L'EMbeDS |
