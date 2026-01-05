@@ -46,3 +46,16 @@ __PDAI 1__
 |5 |MON 01/12/25| 14:00-17:00, 3 hours| Modules & Exceptions & OOP <br> Applications to economic ABM models | Maffi, Aula 1 |
 |6 |WED 03/12/25| 14:00-17:00, 3 hours| Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Centrale, Aula 3|
 |7 |FRI 05/12/25| 14:00-17:00, 3 hours| Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Maffi, Aula 1 |
+
+__PDAI 2__
+
+| Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
+|---|---|---|---|---|
+|1 |FRI 06/02/26| 14:00-16:00, 2 hours| Introduction <br> Project description <br> Recap on Libraries for Data Manipulation (numpy/pandas)| Maffi, Aula 3 l'EMbeDS|
+|2 |TUE 10/02/26| 16:00-18:00, 2 hours| Recap on Libraries for Data Manipulation (numpy/pandas) <br> EDA on titanic | Maffi, Aula 3 l'EMbeDS |
+|3 |FRI 13/02/26| 15:00-18:00, 3 hours| Pre-processing & EDA & Project work | Maffi, Aula 3 l'EMbeDS|
+|4 |MON 16/02/26| 15:00-18:00, 2 hours| Unsupervised ML & Project work | Maffi, Aula 3 l'EMbeDS |
+|5 |TUE 24/02/26| 15:00-18:00, 3 hours| Supervised ML & Project work | Maffi, Aula 3 l'EMbeDS |
+|6 |FRI 27/02/26| 15:00-18:00, 3 hours| Research-driven/advanced topics 1: Neural networks, Graph neural networks | Maffi, Aula 3 l'EMbeDS|
+|7 |MON 02/03/26| 16:00-18:00, 2 hours| Research-driven/advanced topics 2: Generative AI and LLM | Maffi, Aula 3 l'EMbeDS |
+|7 |TUE 03/03/26| 16:00-18:00, 2 hours| Research-driven/advanced topics 2: Process-oriented Data Science - Process Mining | Maffi, Aula 3 l'EMbeDS |
