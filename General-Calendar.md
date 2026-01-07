@@ -47,7 +47,7 @@ __PDAI 1__
 |6 |WED 03/12/25| 14:00-17:00, 3 hours| Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Centrale, Aula 3|
 |7 |FRI 05/12/25| 14:00-17:00, 3 hours| Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Maffi, Aula 1 |
 
-__PDAI 2__
+__PDAI 2 ML__
 
 | Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
 |---|---|---|---|---|
