@@ -21,10 +21,10 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Lecturer**: Andrea Vandin (andrea.vandin@santannapisa.it)
 
-**Co-lecturer**: Daniele Giachini (daniele.giachini@santannapisa.it, 1-hour digression on Agent-based models)<br/>
+**Co-lecturer**: Daniele Giachini (daniele.giachini@santannapisa.it), 1-hour digression on Agent-based models)<br/>
 **Guest-lecturers**: 
- - Riccardo Porcedda (riccardo.porcedda@santannapisa.it, 2-hours research-driven topic on Neural Networks and Graph Neural Networks)
- - Lorenzo Emer (lorenzo.emer@santannapisa.it, 2-hours research-driven topic on Generative AI)
+ - Riccardo Porcedda (riccardo.porcedda@santannapisa.it), 2-hours research-driven topic on Neural Networks and Graph Neural Networks
+ - Lorenzo Emer (lorenzo.emer@santannapisa.it), 2-hours research-driven topic on Generative AI
 
 *History*: 
 - In its first editions, the course has been originally co-designed and co=managed with Dr. Daniele Licari, now at Bank of Italy.
