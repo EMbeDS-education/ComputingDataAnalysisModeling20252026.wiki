@@ -26,10 +26,9 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
  - Riccardo Porcedda (riccardo.porcedda@santannapisa.it, 2-hours research-driven topic on Neural Networks and Graph Neural Networks)
  - Lorenzo Emer (lorenzo.emer@santannapisa.it, 2-hours research-driven topic on Generative AI)
 
-**Former teaching Assistant**: Sima Sarv Ahrabi ([Sima.SarvAhrabi@santannapisa.it](mailto:Sima.SarvAhrabi@santannapisa.it))
-
 *History*: 
-In his first editions, the course has been originally co-designed and co=managed with Dr. Daniele Licari, now at Bank of Italy.
+- In its first editions, the course has been originally co-designed and co=managed with Dr. Daniele Licari, now at Bank of Italy.
+- In several past editions, the course had the precious support as teaching Assistant by Sima Sarv Ahrabi ([Sima.SarvAhrabi@santannapisa.it](mailto:Sima.SarvAhrabi@santannapisa.it))
  
 **Language**: English
 
