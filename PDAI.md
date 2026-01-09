@@ -28,8 +28,8 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Former teaching Assistant**: Sima Sarv Ahrabi ([Sima.SarvAhrabi@santannapisa.it](mailto:Sima.SarvAhrabi@santannapisa.it))
 
-*Former co-lecturer*: Daniele Licari, now at Bank of Italy.
-- Daniele co-designed these courses and has been co-lecturer until leaving Sant'Anna
+*History*: 
+In his first editions, the course has been originally co-designed and co=managed with Dr. Daniele Licari, now at Bank of Italy.
  
 **Language**: English
 
