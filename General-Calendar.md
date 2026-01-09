@@ -54,7 +54,7 @@ __PDAI 2 ML__
 |1 |WED 04/02/26| 16:00-18:00, 2 hours| Introduction <br> Project description <br> Recap on Libraries for Data Manipulation (numpy/pandas)| Sede centrale, Aula 3 L'EMbeDS|
 |2 |MON 09/02/26| 16:00-18:00, 2 hours| Recap on Libraries for Data Manipulation (numpy/pandas) <br> EDA on titanic | Maffi, Aula 3 L'EMbeDS |
 |3 |WED 11/02/26| 15:00-18:00, 3 hours| Pre-processing & EDA & Project work | Maffi, Aula 3 L'EMbeDS|
-|4 |MON 16/02/26| 15:00-18:00, 2 hours| Unsupervised ML & Project work | Maffi, Aula 3 L'EMbeDS |
+|4 |MON 16/02/26| 15:00-18:00, 3 hours| Unsupervised ML & Project work | Maffi, Aula 3 L'EMbeDS |
 |5 |TUE 24/02/26| 15:00-18:00, 3 hours| Supervised ML & Project work | Maffi, Aula 3 L'EMbeDS |
 |6 |THU 26/02/26| 15:00-18:00, 3 hours| Research-driven/advanced topics 1: Neural networks, Graph neural networks & <br/> Project work | Maffi, Aula 3 L'EMbeDS|
 |7 |MON 02/03/26| 16:00-18:00, 2 hours| Research-driven/advanced topics 2: Generative AI and LLM | Maffi, Aula 3 L'EMbeDS |
