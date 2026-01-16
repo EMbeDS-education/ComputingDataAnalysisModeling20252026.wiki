@@ -16,7 +16,7 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
  
 **Language**: English
 
-**Duration**: Module 1 20h (February 5 to 21, 2025); Module 2 20h (March 5 to 21, 2025).
+**Duration**: Module 1 20h (February 5 to 20, 2026); Module 2 20h (March 5 to 20, 2026).
 
 **Description**: This course will introduce the students to various aspects of contemporary Statistical Learning, with a particular focus on approaches for the analysis of large, complex datasets. The content will be organized in two Modules, and will include topics selected from the following areas: 
 
