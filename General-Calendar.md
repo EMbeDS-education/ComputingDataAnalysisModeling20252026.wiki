@@ -63,8 +63,6 @@ __PDAI 2 ML__
 
 ## __SLLD__
 
-> __TO BE UPDATED__
-
 SLLD: Statistical Learning & Large Data. Francesca Chiaromonte, 40h
 - Module 1, Second semester, 20h (14h lectures, 6h practicum), 3 weeks,  
 - Module 2, Second semester, 20h (14h lectures, 6h practicum), 3 weeks  
@@ -72,7 +70,6 @@ SLLD: Statistical Learning & Large Data. Francesca Chiaromonte, 40h
 
 __SLLD 1__
 
-> __TO BE UPDATED__
 | Class| Date   | Time  | Topic   | Lecturer   | Location |
 |---|---|---|---|---|---|
 | 1 | 04/02/26  | 14:00-16:00  | Intro, Clustering |    Chiaromonte         | Via Maffi, L'EMbeDS Lab (Aula 3) |
