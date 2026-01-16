@@ -19,13 +19,13 @@ __ASM Calendar:__
 
 | Date   | Time   | Topic (may change according to pace of classes)                              | Location               |
 |--------|--------|------------------------------------------------------------------------------|------------------------|
-| 03/11  | 15-17  | Introduction to the course and to linear regression                          | Maffi, Aula 3 l'EMbeDS |
-| 06/11  | 14-17  | Linear regression: model diagnostics, multiple linear regression             | Maffi, Aula 3 l'EMbeDS |
-| 12/11  | 14-17  | GLM introduction, logit model                                                | Maffi, Aula 3 l'EMbeDS |
-| 18/11  | 14-17  | Probit model, ordinal logit and probit                                       | Maffi, Aula 3 l'EMbeDS |
-| 21/11  | 14-17  | Poisson regression and other GLMs                                            | Maffi, Aula 3 l'EMbeDS |
-| 02/12  | 14-17  | Random effect models                                                         | Maffi, Aula 3 l'EMbeDS |
-| 09/12  | 14-17  | Recap and applications                                                       | Maffi, Aula 3 l'EMbeDS |
+| 03/11  | 15-17  | Introduction to the course and to linear regression                          | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 06/11  | 14-17  | Linear regression: model diagnostics, multiple linear regression             | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 12/11  | 14-17  | GLM introduction, logit model                                                | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 18/11  | 14-17  | Probit model, ordinal logit and probit                                       | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 21/11  | 14-17  | Poisson regression and other GLMs                                            | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 02/12  | 14-17  | Random effect models                                                         | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 09/12  | 14-17  | Recap and applications                                                       | Via Maffi, L'EMbeDS Lab (Aula 3) |
 
 
 ## __PDAI__
@@ -52,13 +52,13 @@ __PDAI 2 ML__
 | Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
 |---|---|---|---|---|
 |1 |WED 04/02/26| 16:00-18:00, 2 hours| Introduction <br> Project description <br> Recap on Libraries for Data Manipulation (numpy/pandas)| Sede centrale, Aula 3 L'EMbeDS|
-|2 |MON 09/02/26| 16:00-18:00, 2 hours| Recap on Libraries for Data Manipulation (numpy/pandas) <br> EDA on titanic | Maffi, Aula 3 L'EMbeDS |
-|3 |WED 11/02/26| 15:00-18:00, 3 hours| Pre-processing & EDA & Project work | Maffi, Aula 3 L'EMbeDS|
-|4 |MON 16/02/26| 15:00-18:00, 3 hours| Unsupervised ML & Project work | Maffi, Aula 3 L'EMbeDS |
-|5 |TUE 24/02/26| 15:00-18:00, 3 hours| Supervised ML & Project work | Maffi, Aula 3 L'EMbeDS |
-|6 |THU 26/02/26| 15:00-18:00, 3 hours| Research-driven/advanced topics 1: Neural networks, Graph neural networks & <br/> Project work | Maffi, Aula 3 L'EMbeDS|
-|7 |MON 02/03/26| 16:00-18:00, 2 hours| Research-driven/advanced topics 2: Generative AI and LLM | Maffi, Aula 3 L'EMbeDS |
-|7 |TUE 03/03/26| 16:00-18:00, 2 hours| Research-driven/advanced topics 3: Process-oriented Data Science - Process Mining | Maffi, Aula 3 L'EMbeDS |
+|2 |MON 09/02/26| 16:00-18:00, 2 hours| Recap on Libraries for Data Manipulation (numpy/pandas) <br> EDA on titanic | Via Maffi, L'EMbeDS Lab (Aula 3) |
+|3 |WED 11/02/26| 15:00-18:00, 3 hours| Pre-processing & EDA & Project work | Via Maffi, L'EMbeDS Lab (Aula 3)|
+|4 |MON 16/02/26| 15:00-18:00, 3 hours| Unsupervised ML & Project work | Via Maffi, L'EMbeDS Lab (Aula 3) |
+|5 |TUE 24/02/26| 15:00-18:00, 3 hours| Supervised ML & Project work | Via Maffi, L'EMbeDS Lab (Aula 3) |
+|6 |THU 26/02/26| 15:00-18:00, 3 hours| Research-driven/advanced topics 1: Neural networks, Graph neural networks & <br/> Project work | Via Maffi, L'EMbeDS Lab (Aula 3)|
+|7 |MON 02/03/26| 16:00-18:00, 2 hours| Research-driven/advanced topics 2: Generative AI and LLM | Via Maffi, L'EMbeDS Lab (Aula 3) |
+|7 |TUE 03/03/26| 16:00-18:00, 2 hours| Research-driven/advanced topics 3: Process-oriented Data Science - Process Mining | Via Maffi, L'EMbeDS Lab (Aula 3) |
 
 
 ## __SLLD__
