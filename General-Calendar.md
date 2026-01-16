@@ -75,13 +75,13 @@ __SLLD 1__
 > __TO BE UPDATED__
 | Class| Date   | Time  | Topic   | Lecturer   | Location |
 |---|---|---|---|---|---|
-| 1 | 05/02/25  | 14:00-16:00  | Intro, Clustering |    Chiaromonte         | Sede Centrale, Aula 3 |
-| 2 | 06/02/25  | 16:00-19:00  | Clustering | Chiaromonte           | Via Maffi, L'EMbeDS Lab (Aula 3) |
-| 3 | 07/02/25  | 16:00-19:00  | Principal Components | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
-| 4 | 13/02/25  | 16:00-19:00  | Classification | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
-| 5 | 14/02/25  | 16:00-19:00  | Non-parametrics, Smoothing | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
-| 6 | 20/02/25  | 16:00-19:00  | Cross Validation | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
-| 7 | 21/02/25  | 16:00-19:00  | Resampling | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 1 | 04/02/26  | 14:00-16:00  | Intro, Clustering |    Chiaromonte         | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 2 | 05/02/26  | 16:00-19:00  | Clustering | Chiaromonte           | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 3 | 06/02/26  | 16:00-19:00  | Principal Components | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 4 | 12/02/26  | 16:00-19:00  | Classification | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 5 | 13/02/26  | 16:00-19:00  | Non-parametrics, Smoothing | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 6 | 19/02/26  | 16:00-19:00  | Cross Validation | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 7 | 20/02/26  | 16:00-19:00  | Resampling | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
 
 
 __SLLD 2__
