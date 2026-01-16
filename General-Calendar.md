@@ -59,3 +59,28 @@ __PDAI 2 ML__
 |6 |THU 26/02/26| 15:00-18:00, 3 hours| Research-driven/advanced topics 1: Neural networks, Graph neural networks & <br/> Project work | Maffi, Aula 3 L'EMbeDS|
 |7 |MON 02/03/26| 16:00-18:00, 2 hours| Research-driven/advanced topics 2: Generative AI and LLM | Maffi, Aula 3 L'EMbeDS |
 |7 |TUE 03/03/26| 16:00-18:00, 2 hours| Research-driven/advanced topics 3: Process-oriented Data Science - Process Mining | Maffi, Aula 3 L'EMbeDS |
+
+
+## __SLLD__
+
+SLLD: Statistical Learning & Large Data. Francesca Chiaromonte, 40h
+- Module 1, Second semester, 20h (14h lectures, 6h practicum), 3 weeks,  
+- Module 2, Second semester, 20h (14h lectures, 6h practicum), 3 weeks  
+
+
+__SLLD 1__
+
+| Class| Date   | Time  | Topic   | Lecturer   | Location |
+|---|---|---|---|---|---|
+| 1 | 05/02/25  | 14:00-16:00  | Intro, Clustering |    Chiaromonte         | Sede Centrale, Aula 3 |
+| 2 | 06/02/25  | 16:00-19:00  | Clustering | Chiaromonte           | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 3 | 07/02/25  | 16:00-19:00  | Principal Components | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 4 | 13/02/25  | 16:00-19:00  | Classification | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 5 | 14/02/25  | 16:00-19:00  | Non-parametrics, Smoothing | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 6 | 20/02/25  | 16:00-19:00  | Cross Validation | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 7 | 21/02/25  | 16:00-19:00  | Resampling | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
+
+
+__SLLD 2__
+
+TODO
