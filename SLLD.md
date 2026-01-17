@@ -12,7 +12,7 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Practicum coordinator**: Simone Tonini (simone.tonini@santannapisa.it)
 
-**Course referent**: Giaime Paolo Pes (giaimepaolo.pes@santannapisa.it)
+**Course referent**: Edoardo Emanuele (edoardo.emanuele@santannapisa.it) and Pietro Grassi (pietro.grassi@santannapisa.it)
  
 **Language**: English
 
