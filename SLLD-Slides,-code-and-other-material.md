@@ -1,6 +1,6 @@
 ## Module 1
 
-_Note_: Materials for each Practicum may be updated and re-uploaded prior to the corresponding lecture (make sure you are accessing the most up to date materials).
+_Note_: Materials may be updated and re-uploaded prior to each lecture and practicum (make sure you are accessing the most up to date materials).
 
 ### Lecture 1 and 2: 
 * [Clustering Outline](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/SLLD/slides/1_Clustering_Outline.pdf)
@@ -58,12 +58,15 @@ _Note_: Materials for each Practicum may be updated and re-uploaded prior to the
 ---
 ## Projects
 ### Oral Presentations Session
-### Fri May 09, 2025, 3:00pm onward, L'EMbeDS Lab (Aula 3, Via Maffi) 
+### XXX May XXX, 2026, XXX:00pm onward, likely in L'EMbeDS Lab (Aula 3, Via Maffi) 
 
-1. Group: Lanza, Gallo, Florea, Cialdea (Allievi SSSA). Modules 1 and 2. [Predicting mortgage default](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/lanza_gallo_florea_cialdea.pdf).
-2. Group: Cini, Di Lisio, Di Santolo (Allievi SSSA). Modules 1 and 2. [From missing data to model performance: a full pipeline for diabetes classification in Pima indian females](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/cini_dilisio_disantolo.pdf).
-3. Group: Emer, Porcedda (PhD AI for Society). Modules 1 and 2. [Will your paper get accepted?](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/emer_porcedda.pdf)
-4. Group: Domenichelli (PhD AI for Society). Modules 1 and 2. [Everything, everywhere, all at once: how order shapes the embedding space](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/domenichelli.pdf).
+1. Group: NAMES (Allievi SSSA). Modules XXX and XXX. [TITLE](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/FILE.pdf).
+2. ...
+3. Group: NAMES (PhD AI for Society). Modules XXX and XXX. [TITLE](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/FILE.pdf)
+4. ...
+.
+.
+.
 
 **Instructions for Oral Presentations**
 
@@ -80,12 +83,15 @@ _Some parameters_:
 * Rehearse your presentation to make sure that it fits in the allotted time (and, if you are working in a group, that the transitions between members are smooth).
 
 ### Written Reports 
-### Due date: Mon May 19, 2025 
+### Due date: XXX May XXX, 2026 
 
-1. Group: Lanza, Gallo, Florea, Cialdea (Allievi SSSA). Modules 1 and 2. [Machine Learning for mortgage defaults: can we succeed where banks failed?](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/reports/report_lanza_gallo_florea_cialdea.pdf).
-2. Group: Cini, Di Lisio, Di Santolo (Allievi SSSA). Modules 1 and 2. [From missing data to model performance: a full pipeline for diabetes classification in Pima indian females](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/reports/report_cini_dilisio_disantolo.pdf).
-3. Group: Emer, Porcedda (PhD AI for Society). Modules 1 and 2. [Will your paper get accepted? Predicting NeurIPS submission success](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/reports/report_emer_porcedda.pdf)
-4. Group: Domenichelli (PhD AI for Society). Modules 1 and 2. [Everything, everywhere, all at once: how learning order shapes the embedding space](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/reports/report_domenichelli.pdf).
+1. Group: NAMES (Allievi SSSA). Modules XXX and XXX. [TITLE](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/reports/FILE.pdf).
+2. ...
+3. Group: NAME (PhD AI for Society). Modules XXX and XXX. [TITLE](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/reports/FILE.pdf)
+4. ...
+.
+.
+.
 
 **Instructions for Written Reports**
 
