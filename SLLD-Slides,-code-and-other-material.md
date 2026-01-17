@@ -62,11 +62,10 @@ _Note_: Materials may be updated and re-uploaded prior to each lecture and pract
 
 1. Group: NAMES (Allievi SSSA). Modules XXX and XXX. [TITLE](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/FILE.pdf).
 2. ...
-3. Group: NAMES (PhD AI for Society). Modules XXX and XXX. [TITLE](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/FILE.pdf)
+3. Group: NAMES (PhD AI for Society). Modules XXX and XXX. [TITLE](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/FILE.pdf).
 4. ...
-.
-.
-.
+
+etc.
 
 **Instructions for Oral Presentations**
 
@@ -87,11 +86,10 @@ _Some parameters_:
 
 1. Group: NAMES (Allievi SSSA). Modules XXX and XXX. [TITLE](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/reports/FILE.pdf).
 2. ...
-3. Group: NAME (PhD AI for Society). Modules XXX and XXX. [TITLE](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/reports/FILE.pdf)
+3. Group: NAME (PhD AI for Society). Modules XXX and XXX. [TITLE](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/reports/FILE.pdf).
 4. ...
-.
-.
-.
+
+etc.
 
 **Instructions for Written Reports**
 
