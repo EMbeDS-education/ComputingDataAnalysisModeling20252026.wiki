@@ -38,6 +38,7 @@ Compared to traditional courses on multivariate statistics, regression and linea
 
 **Materials**: Our main reference text will be 
 - _An Introduction to Statistical Learning, with Applications in R_ (James, Witten, Hastie, Tibshirani; Springer 1st ed. 2013, 2nd ed. 2021). Copies of the book are available at the SSSA library, but you can download pdf versions of both the 1st and the 2nd editions, which comprises additional topics and materials, from the site https://www.statlearning.com/ (scroll to the bottom). At the site you can also find a python-based version of the book. There are also numerous publicly available MOOC materials associated with this textbook, some from the authors themselves, which can be found online. 
+
 Other books of interest with freely available pdf versions are:   
 - _Computer Age Statistical Inference_ (Efron, Hastie; Cambridge University Press 2016) https://hastie.su.domains/CASI/
 - _Veridical Data Science: the Practice of Responsible Data Analysis and Decision Making_ (Yu, Barter; MIT Press 2024) https://vdsbook.com/. 
