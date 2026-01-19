@@ -51,7 +51,7 @@ __PDAI 2 ML__
 
 | Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
 |---|---|---|---|---|
-|1 |WED 04/02/26| 16:00-18:00, 2 hours| Introduction <br> Project description <br> Recap on Libraries for Data Manipulation (numpy/pandas)| Sede centrale, Aula 3 L'EMbeDS|
+|1 |WED 04/02/26| 16:00-18:00, 2 hours| Introduction <br> Project description <br> Recap on Libraries for Data Manipulation (numpy/pandas)| Via Maffi, L'EMbeDS Lab (Aula 3) |
 |2 |MON 09/02/26| 16:00-18:00, 2 hours| Recap on Libraries for Data Manipulation (numpy/pandas) <br> EDA on titanic | Via Maffi, L'EMbeDS Lab (Aula 3) |
 |3 |WED 11/02/26| 15:00-18:00, 3 hours| Pre-processing & EDA & Project work | Via Maffi, L'EMbeDS Lab (Aula 3)|
 |4 |MON 16/02/26| 15:00-18:00, 3 hours| Unsupervised ML & Project work | Via Maffi, L'EMbeDS Lab (Aula 3) |
