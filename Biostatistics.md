@@ -3,7 +3,7 @@ This is the home page of the course **Biostatistics**.
 
 **Instructors:**
 
-Dott.ssa Valentina Lorenzoni ([valentinalorenzoni@santannapisa.it](mailto:valentina.lorenzoni@santannapisa.it)),
+Dott.ssa Valentina Lorenzoni ([valentina.lorenzoni@santannapisa.it](mailto:valentina.lorenzoni@santannapisa.it)),
 
 **Language:** English/Italian
 
@@ -36,12 +36,12 @@ All course learning outcomes are assessed by a final exam based on an oral prese
 
 **Time schedule:**
 Second semester with the following calendar,<br>
-18 February 2026 17-19 Boyl Room2 <br>
-25 February 2026 17-19 Boyl Room2 <br>
-4 March 2026 17-19 Boyl Room3 <br>
-11 March 2026 17-19 Main building Room10 <br>
-25 March 2026 17-19 Boyl Room3 <br>
-1 April 2026 17-19 Main building Room10 <br>
-8 April 2026 17-19 Boyl Room2 <br>
-15 April 2026 17-19 Boyl Room2 <br>
+18 February 2026, 17-19 Boyl Room2 <br>
+25 February 2026, 17-19 Boyl Room2 <br>
+4 March 2026, 17-19 Boyl Room3 <br>
+11 March 2026, 17-19 Main building Room10 <br>
+25 March 2026, 17-19 Boyl Room3 <br>
+1 April 2026, 17-19 Main building Room10 <br>
+8 April 2026, 17-19 Boyl Room2 <br>
+15 April 2026, 17-19 Boyl Room2 <br>
 
