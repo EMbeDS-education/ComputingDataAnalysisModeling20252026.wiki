@@ -21,8 +21,8 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Lecturer**: Andrea Vandin (andrea.vandin@santannapisa.it)
 
-**Co-lecturer**: Daniele Giachini (daniele.giachini@santannapisa.it), 1-hour digression on Agent-based models)<br/>
-**Guest-lecturers**: 
+**Co-lecturer for PDAI1**: Daniele Giachini (daniele.giachini@santannapisa.it), 1-hour digression on Agent-based models)<br/>
+**Guest-lecturers  for PDAI2 ML**: 
  - Riccardo Porcedda (riccardo.porcedda@santannapisa.it), 2-hours research-driven topic on Neural Networks and Graph Neural Networks
  - Lorenzo Emer (lorenzo.emer@santannapisa.it), 2-hours research-driven topic on Generative AI and Large Language Models
 
