@@ -84,7 +84,8 @@ Images, CSV files and other files necessary in some of the notebooks
 
     * [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
-    * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/M2_01NumPy_Assignments.ipynb)
+      * [Assignments](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/assignments/06NumPy_Assignments.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/06NumPy_Assignments.ipynb)
+
 
 
     * [Exploratory Data Analysis (EDA) on the Titanic Dataset & Project work](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_01Titanic_EDA.ipynb) 
