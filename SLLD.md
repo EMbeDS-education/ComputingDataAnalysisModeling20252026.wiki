@@ -10,7 +10,7 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Instructor**: Francesca Chiaromonte (francesca.chiaromonte@santannapisa.it)
 
-**Practicum coordinator**: Simone Tonini (simone.tonini@santannapisa.it)
+**Practicum coordinators**: Riccardo Porcedda (riccardo.porcedda@santannapisa.it), Lorenzo Emer (lorenzo.emer@santannapisa.it), Simone Tonini (simone.tonini@santannapisa.it)
 
 **Course referents**: Edoardo Emanuele (edoardo.emanuele@santannapisa.it), Pietro Grassi (pietro.grassi@santannapisa.it)
  
