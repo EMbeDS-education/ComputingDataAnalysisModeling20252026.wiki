@@ -96,6 +96,22 @@ Images, CSV files and other files necessary in some of the notebooks
   - [Numpy/Pandas - Done in class 2](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/kahoot/PDAI2_01.xlsx)
 
 
+### Class 3-5: 
+
+- Jupyter notebooks: 
+  - [BreastCancer 1: Preprocessing and EDA & Project work](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_03BreastCancer_Preprocessing.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_03BreastCancer_Preprocessing.ipynb)
+
+  - [BreastCancer 2: Unsupervised ML & Project work](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_04BreastCancer_Unsupervised.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_04BreastCancer_Unsupervised.ipynb)
+    * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/M2_04PCA_TSNE_KMeans_Images_Assignments.ipynb)
+
+  - [BreastCancer 3: Supervised ML & Project work](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_05BreastCancer_Supervised.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_56BreastCancer_Supervised.ipynb)
+
+* [Wisconsin Breast Cancer Dataset](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/PDAI/jupyter/jupyterNotebooks/data/WBCD.csv)
+
+
 
 
 ---
