@@ -1,7 +1,7 @@
 To download files, right-click on the link, and select 'Save link as'
 
 
-# Part 1
+# Part 1: Principles of Structured Programming (Andrea Vandin, 18 hours)
 > Jupyter notebooks will be used as _slides_. These can be:
 >   - Opened online using Colab
 >   - Downloaded and opened locally using Visual Studio Code
