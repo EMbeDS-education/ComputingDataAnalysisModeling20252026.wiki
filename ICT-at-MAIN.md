@@ -1,5 +1,6 @@
-This is the home page of the course __ICT: Business intelligence & CRM__, Master of Science in Innovation Management – MAIN,
-academic year 2025/26.
+This is the home page of the course 
+- __ICT: Business intelligence & CRM__, 
+- Master of Science in Innovation Management – MAIN, academic year 2025/26.
 
 The course spans coding, database theory, graph databases, and hints of generative AI.
 
