@@ -68,8 +68,7 @@ Lectures are of three types:
 Students need to produce a project composed of three parts, one per group of topics above. The first is about generation, population and querying of a data base. The second is about generation, and querying of a data warehouse for answering to some business questions. An exercise on graph data bases. Students will get an evaluation for each part and the average of the grades will produce the final grade. 
 
 # Teaching Material
--	Coding notebooks available here
--	Slides
+-	Coding notebooks and slides available in the page accessible from the menu on the right
 -	[Databases essentials - Antonio Albano](https://github.com/EMbeDS-education/ICT20242025/raw/main/bookdb.pdf)
 -	A First Course in Database Systems, Jeffery D. Ullman and Jennifer Widom 
 -	[Decision Support Databases Essentials - Antonio Albano](https://github.com/EMbeDS-education/ICT20242025/raw/main/bookdw.pdf)
