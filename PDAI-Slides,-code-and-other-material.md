@@ -107,7 +107,7 @@ Images, CSV files and other files necessary in some of the notebooks
     * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/M2_04PCA_TSNE_KMeans_Images_Assignments.ipynb)
 
   - [BreastCancer 3: Supervised ML & Project work](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_05BreastCancer_Supervised.ipynb) 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_56BreastCancer_Supervised.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_05BreastCancer_Supervised.ipynb)
 
 * [Wisconsin Breast Cancer Dataset](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/PDAI/jupyter/jupyterNotebooks/data/WBCD.csv)
 
@@ -116,13 +116,13 @@ Images, CSV files and other files necessary in some of the notebooks
 
 - Jupyter notebooks: 
   - [Nueral networks, by Riccardo Porcedda](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_06NeuralNetworks.ipynb) 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/
-EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_06NeuralNetworks.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_06NeuralNetworks.ipynb)
+
 
 ### Class 7: 
 
 - Jupyter notebooks: 
-  - [Generative AI and LLM, by Lorenzo Emer](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_07GenAILLM.ipynb) 
+  - [Generative AI and LLM by Lorenzo Emer](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_07GenAILLM.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/
 EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_07GenAILLM.ipynb)
 
