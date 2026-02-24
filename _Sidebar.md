@@ -5,6 +5,9 @@
 
 
 ## Course-specific
+### [ASM](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/ASM)
+* [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/SISS-Slides,-code-and-other-material)
+
 ### [Biostatistics](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/[CSIR](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/Biostatistics))
 ### [BPM-PM](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/BPM%E2%80%90PM)
 * [Setup your machine](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/BPM‐PM:-Setup-your-machine)
@@ -17,7 +20,5 @@
 * [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/PDAI-Slides,-code-and-other-material)
 * [Setup your machine](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/PDAI-Setup-your-machine)
 * [Extra coding exercises](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/PDAI-Extra-coding-exercises)
-### [ASM](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/ASM)
-* [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/SISS-Slides,-code-and-other-material)
 ### [SLLD](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/SLLD)
 * [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/SLLD-Slides,-code-and-other-material)
