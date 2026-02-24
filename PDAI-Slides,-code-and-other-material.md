@@ -120,6 +120,14 @@ https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/ma
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/
 EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_06NeuralNetworks.ipynb)
 
+### Class 6: 
+
+- Jupyter notebooks: 
+  - [Generative AI and LLM](
+https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_07GenAILLM.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/
+EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_07GenAILLM.ipynb)
+
 
 
 
