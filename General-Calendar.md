@@ -84,3 +84,21 @@ __SLLD 1__
 __SLLD 2__
 
 TODO
+
+## __ASM__
+
+ASM2: Applied Statistical Modeling 2. Valentina Lorenzoni, 20h
+- Second semester: 11.03.2026 - 22.04.2026, 20h (lectures and practicum).
+
+
+__ASM2 Calendar:__
+
+| Date   | Time        | Topic (may change according to pace of classes)                              | Location         |
+|--------|-------------|------------------------------------------------------------------------------|------------------|
+| 11/03  | 10-13       | Introduction to the course and to time-to-event data                         | Alliata (Aula 1) |
+| 17/03  | 14-17       | Analysis and regression models for time-to-event data                        | Alliata (Aula 1) |
+| 23/03  | 10-13       | Regression models for time-to-event data                                     | Alliata (Aula 1) |
+| 8/04   | 14-17       | Competing-risk-analysis                                                      | Alliata (Aula 1) |
+| 15/04  | 14-17       | Introduction to regression models for constrained data                       | Boyl (Aula 2)    |
+| 20/04  | 13.30-15.30 | Beta regression                                                              | Alliata (Aula 1) |
+| 22/04  | 14-17       | Tobit regression                                                             | Boyl (Aula 2)    |
