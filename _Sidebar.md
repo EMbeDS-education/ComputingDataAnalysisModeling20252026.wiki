@@ -1,7 +1,7 @@
 ## All courses
 * [Home](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/Home)
 * [General calendar](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/General-Calendar)
-* [Datasets](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/Datasets)
+* [Datasets](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/tree/main/datasets)
 
 
 ## Course-specific
