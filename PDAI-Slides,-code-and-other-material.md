@@ -112,6 +112,15 @@ Images, CSV files and other files necessary in some of the notebooks
 * [Wisconsin Breast Cancer Dataset](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/PDAI/jupyter/jupyterNotebooks/data/WBCD.csv)
 
 
+### Class 6: 
+
+- Jupyter notebooks: 
+  - [Nueral networks](
+https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_06NeuralNetworks.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/
+EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_06NeuralNetworks.ipynb)
+
+
 
 
 ---
