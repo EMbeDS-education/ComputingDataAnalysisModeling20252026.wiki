@@ -10,6 +10,8 @@
 * [Slides, code and other material ASM2](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/ASM2-Slides,-codes-and-other-materials)
 
 ### [Biostatistics](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/[CSIR](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/Biostatistics))
+* [Slides, code and other material ASM2](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/Biostatistics)
+
 ### [BPM-PM](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/BPM%E2%80%90PM)
 * [Setup your machine](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/BPM‐PM:-Setup-your-machine)
 ### [ICT at MAIN](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/ICT-at-MAIN)
