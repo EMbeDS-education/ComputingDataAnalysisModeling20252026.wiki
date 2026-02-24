@@ -6,7 +6,8 @@
 
 ## Course-specific
 ### [ASM](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/ASM)
-* [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/SISS-Slides,-code-and-other-material)
+* [Slides, code and other material ASM1](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/ASM)
+* [Slides, code and other material ASM2](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/ASM2-Slides,-codes-and-other-materials)
 
 ### [Biostatistics](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/[CSIR](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/Biostatistics))
 ### [BPM-PM](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/BPM%E2%80%90PM)
