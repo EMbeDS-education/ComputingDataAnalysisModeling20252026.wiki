@@ -12,6 +12,7 @@
 * [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/ICT-at-MAIN:-Slides-&-code)
 
 ### [ISE](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/ISE)
+* [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/ISE)
 ### [PDAI](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/PDAI)
 * [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/PDAI-Slides,-code-and-other-material)
 * [Setup your machine](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/PDAI-Setup-your-machine)
