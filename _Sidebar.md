@@ -6,7 +6,7 @@
 
 ## Course-specific
 ### [Biostatistics](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/[CSIR](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/Biostatistics))
-### [BPM-PM](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/BPM-PM)
+### [BPM-PM](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/BPM%E2%80%90PM)
 * [Setup your machine](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/BPM‐PM:-Setup-your-machine)
 ### [ICT at MAIN](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/ICT-at-MAIN)
 * [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/ICT-at-MAIN:-Slides-&-code)
