@@ -115,15 +115,18 @@ Images, CSV files and other files necessary in some of the notebooks
 ### Class 6: 
 
 - Jupyter notebooks: 
-  - [Nueral networks, by Riccardo Porcedda](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_06NeuralNetworks.ipynb) 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_06NeuralNetworks.ipynb)
+  - [Nueral networks, by Riccardo Porcedda](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_06NeuralNetworks.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_06NeuralNetworks.ipynb)
 
 
 ### Class 7: 
 
 - Jupyter notebooks: 
-  - [Generative AI and LLM by Lorenzo Emer](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_07GenAILLM.ipynb) 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/
+  - [Nueral networks, by Riccardo Porcedda](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_07GenAILLM.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_07GenAILLM.ipynb)
+
+
+
+- Jupyter notebooks: 
+  - [Generative AI and LLM by Lorenzo Emer](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_07GenAILLM.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/
 EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_07GenAILLM.ipynb)
 
 
