@@ -83,7 +83,15 @@ __SLLD 1__
 
 __SLLD 2__
 
-TODO
+| Class| Date   | Time  | Topic   | Lecturer   | Location |
+|---|---|---|---|---|---|
+| 1 | 04/03/26  | 14:00-16:00  | Review, Linear and Generalized Linear Models |    Chiaromonte         | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 2 | 05/03/26  | 16:00-19:00  | Ridge and LASSO | Chiaromonte           | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 3 | 06/03/26  | 16:00-19:00  | Feature Selection | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 4 | 12/03/26  | 16:00-19:00  | Supervised Dimension Reduction | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 5 | 13/03/26  | 16:00-19:00  | Feature Screening | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 6 | 19/03/26  | 16:00-19:00  | Subsampling, Partitioning and Rebalancing | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 7 | 20/03/26  | 16:00-19:00  | Reducing, Selecting and Leveraging Structure | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
 
 ## __ASM__
 
