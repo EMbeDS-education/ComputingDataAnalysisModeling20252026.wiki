@@ -30,4 +30,11 @@ To download files, right-click on the link, and select 'Save link as'
  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/jupyter/jupyterNotebooks/assignments/02Collections_Assignments.ipynb)
 * [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/ICT/kahoot/ICT_M1_2.xlsx)
 
+### Class 4:
+* Jupyter notebooks: 
+    * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/ICT/jupyter/jupyterNotebooks/03ControlAndRepetitionStatements.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/jupyter/jupyterNotebooks/03ControlAndRepetitionStatements.ipynb)
+    * [Assignments](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/ICT/jupyter/jupyterNotebooks/assignments/03ControlAndRepetitionStatements_Assignments.ipynb) 
+ [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/jupyter/jupyterNotebooks/assignments/03ControlAndRepetitionStatements_Assignments.ipynb)
+* [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/ICT/kahoot/ICT_M1_3.xlsx)
 
