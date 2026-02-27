@@ -115,8 +115,9 @@ Images, CSV files and other files necessary in some of the notebooks
 ### Class 6: 
 
 - Jupyter notebooks: 
-  - [Neural networks, by Riccardo Porcedda](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_06_NeuralNetworks.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_06_NeuralNetworks.ipynb)
-
+  - [Neural networks and Graph Neural Networks, by Riccardo Porcedda](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_06_NeuralNetworks.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_06_NeuralNetworks.ipynb)
+- Slides:
+  - [Neural networks and Graph Neural Networks, by Riccardo Porcedda](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/slides/M2_06_Neural_Networks_and_GNNs.pdf)
 
 ### Class 7: 
 
