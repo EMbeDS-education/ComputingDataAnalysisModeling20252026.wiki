@@ -1,0 +1,1 @@
+Home page for the course Spatial Data Analysis, by Matteo Coronese
