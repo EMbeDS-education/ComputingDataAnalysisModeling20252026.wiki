@@ -4,10 +4,10 @@ Home page for the course Spatial Data Analysis, by Matteo Coronese.
 This course introduces foundational and advanced methods for the analysis of spatial data, with a focus on practical implementation in R. It covers core concepts of spatial information such as coordinate reference systems, vector and raster data models, spatial joins, distance measures and visualization techniques. The course examines exploratory spatial data analysis, including spatial autocorrelation and local patterns of spatial association. Building on these foundations, it discusses methods to detect, model and account for spatial dependence in empirical analysis. Through applications to socio-economic and environmental data, participants develop the ability to incorporate spatial structure into quantitative research and to understand its implications for inference and interpretation.
 
 ## Lectures Schedule:
-June 8th, 10-13, Aula 4 Sant'Anna Main Building
-June 9th, 10-12, Aula 3 Sant'Anna Main Building
-June 10th, 14-17, Aula 3 Sant'Anna Main Building
-June 15th, 11-13, Aula 3 Sant'Anna Main Building
+* June 8th, 10-13, Aula 4 Sant'Anna Main Building
+* June 9th, 10-12, Aula 3 Sant'Anna Main Building
+* June 10th, 14-17, Aula 3 Sant'Anna Main Building
+* June 15th, 11-13, Aula 3 Sant'Anna Main Building
 
 <!--
 To download files, right-click on the link, and select 'Save link as'
