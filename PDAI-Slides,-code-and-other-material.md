@@ -121,6 +121,8 @@ Images, CSV files and other files necessary in some of the notebooks
 
 ### Class 7: 
 
+- Slides:
+  - [Generative AI and LLM, by Lorenzo Emer](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/slides/M2_07_LLMs.pdf)
 - Jupyter notebooks: 
   - [Generative AI and LLM, by Lorenzo Emer](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/PDAI/jupyter/jupyterNotebooks/M2_07GenAILLM.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/PDAI/jupyter/jupyterNotebooks/M2_07GenAILLM.ipynb)
 
