@@ -36,5 +36,28 @@ To download files, right-click on the link, and select 'Save link as'
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/jupyter/jupyterNotebooks/03ControlAndRepetitionStatements.ipynb)
     * [Assignments](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/ICT/jupyter/jupyterNotebooks/assignments/03ControlAndRepetitionStatements_Assignments.ipynb) 
  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/jupyter/jupyterNotebooks/assignments/03ControlAndRepetitionStatements_Assignments.ipynb)
-* [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/ICT/kahoot/ICT_M1_3.xlsx)
 
+
+
+
+### Class 5:
+* Jupyter notebooks: 
+    * [Functions](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/ICT/jupyter/jupyterNotebooks/04Functions.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/jupyter/jupyterNotebooks/04Functions.ipynb)
+    * [Creation of word clouds for online news](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/ICT/jupyter/jupyterNotebooks/04WordCloudCovid.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/jupyter/jupyterNotebooks/04WordCloudCovid.ipynb)
+    * [Assignments](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/ICT/jupyter/jupyterNotebooks/assignments/04Functions_Assignments.ipynb) 
+ [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/jupyter/jupyterNotebooks/assignments/04Functions_Assignments.ipynb)
+    * Cool Assignment :sunglasses: : [Reviews of The CaPythonE Restaurant](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/ICT/jupyter/jupyterNotebooks/assignments/04Functions_TheCaPythone_Assignments.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/jupyter/jupyterNotebooks/assignments/04Functions_TheCaPythone_Assignments.ipynb)
+       - We suggest you to do the first 2 or 3 assignments from the first set, then focus on this with our live help, then complete the others at home
+
+### Class 6:
+* Jupyter notebooks: 
+    * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/ICT/jupyter/jupyterNotebooks/05ModulesExceptionsAndOOP.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/jupyter/jupyterNotebooks/05ModulesExceptionsAndOOP.ipynb)
+       * Files imported by the main jupyter notebook to be put in the same folder of the main file (_they are actually downloaded by the code itself. No need to do anything):
+         * [Imported Python file](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/ICT/jupyter/jupyterNotebooks/test_import_py.py)
+       * Files imported by the main jupyter notebook to be put in a folder named _otherpath_ placed in the same folder of the main file (_they are actually downloaded and movide by the code itself. No need to do anything).
+           * [Imported Python file](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/ICT/jupyter/jupyterNotebooks/otherpath/test_import_py_nested.py)
+    * [Assignments](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/ICT/jupyter/jupyterNotebooks/assignments/05ModulesExceptionsAndOOP_Assignments.ipynb) 
+ [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/jupyter/jupyterNotebooks/assignments/05ModulesExceptionsAndOOP_Assignments.ipynb)
