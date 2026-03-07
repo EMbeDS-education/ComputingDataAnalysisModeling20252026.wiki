@@ -65,7 +65,8 @@ To download files, right-click on the link, and select 'Save link as'
 
 
 # Part 2: Principles of Relational Data Bases (Anna Monreale, 8 hours)
+- TODO
 
-
-# Part 4: Principles of Graph Data Bases and Advanced Information Retrieval (Paolo Ferragina, 10 hours)
+# Part e: Principles of Graph Data Bases and Advanced Information Retrieval (Paolo Ferragina, 10 hours)
+- TODO
 
