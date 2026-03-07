@@ -62,3 +62,10 @@ To download files, right-click on the link, and select 'Save link as'
            * [Imported Python file](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/ICT/jupyter/jupyterNotebooks/otherpath/test_import_py_nested.py)
     * [Assignments](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/ICT/jupyter/jupyterNotebooks/assignments/05ModulesExceptionsAndOOP_Assignments.ipynb) 
  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/jupyter/jupyterNotebooks/assignments/05ModulesExceptionsAndOOP_Assignments.ipynb)
+
+
+# Part 2: Principles of Relational Data Bases (Anna Monreale, 8 hours)
+
+
+# Part 4: Principles of Graph Data Bases and Advanced Information Retrieval (Paolo Ferragina, 10 hours)
+
