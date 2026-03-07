@@ -63,6 +63,12 @@ To download files, right-click on the link, and select 'Save link as'
     * [Assignments](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/ICT/jupyter/jupyterNotebooks/assignments/05ModulesExceptionsAndOOP_Assignments.ipynb) 
  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/jupyter/jupyterNotebooks/assignments/05ModulesExceptionsAndOOP_Assignments.ipynb)
 
+### Classes 7,8, and 9:
+* Jupyter notebooks: 
+  * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/main/ICT/jupyter/jupyterNotebooks/06NumPy_Pandas.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/jupyter/jupyterNotebooks/06NumPy_Pandas.ipynb)
+  * [Assignments](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/ICT/jupyter/jupyterNotebooks/assignments/06NumPy_Assignments.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/jupyter/jupyterNotebooks/assignments/06NumPy_Assignments.ipynb)
+
 
 # Part 2: Principles of Relational Data Bases (Anna Monreale, 8 hours)
 - TODO
