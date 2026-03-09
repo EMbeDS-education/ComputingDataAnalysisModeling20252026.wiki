@@ -93,7 +93,7 @@ __SLLD 2__
 | 6 | 19/03/26  | 16:00-19:00  | Subsampling, Partitioning and Rebalancing | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
 | 7 | 20/03/26  | 16:00-19:00  | Reducing, Selecting and Leveraging Structure | Chiaromonte | Via Maffi, L'EMbeDS Lab (Aula 3) |
 
-## __ASM__
+## __ASM2__
 
 ASM2: Applied Statistical Modeling 2. Valentina Lorenzoni, 20h
 - Second semester: 11.03.2026 - 22.04.2026, 20h (lectures and practicum).
