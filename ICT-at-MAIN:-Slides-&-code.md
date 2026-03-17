@@ -6,6 +6,13 @@ To download files, right-click on the link, and select 'Save link as'
 >   - Opened online using Colab
 >   - Downloaded and opened locally using Visual Studio Code
 
+Results of the Kahoots
+* [Basics](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/ICT/kahoot/ICT_P1_1.xlsx)
+* [Data types and operations](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/ICT/kahoot/ICT_DataTypes_operations.xlsx)
+* [NumPy](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/ICT/kahoot/ICT_NumPy.xlsx)
+* [Pandas](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/ICT/kahoot/ICT_Pandas.xlsx)
+
+
 
 ### Classes 1 and 2: 
 * Jupyter notebooks: 
@@ -18,8 +25,6 @@ To download files, right-click on the link, and select 'Save link as'
  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/jupyter/jupyterNotebooks/assignments/01DataTypesAndOperations_Live.ipynb)
   - [Data types and operations: assignments](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/ICT/jupyter/jupyterNotebooks/assignments/01DataTypesAndOperations_Assignments.ipynb) 
  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/jupyter/jupyterNotebooks/assignments/01DataTypesAndOperations_Assignments.ipynb)
-
-* [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/ICT/kahoot/ICT_P1_1.xlsx)
 
 
 ### Class 3:
