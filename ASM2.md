@@ -1,0 +1,2 @@
+### General info
+The course aims to provide students with a methodological and applied background of models for time-to-event data (focusing on survival analysis and specifically on Cox proportional hazard model and on models for competing risk), models for constrained and censored response variables focusing on survival analysis, beta and tobit regression. The course foresee a practice-oriented approach with applications in the context of social sciences, and assumes prior knowledge of the foundations of Probability, Inferential Statistics, and Regression models
