@@ -29,5 +29,5 @@
 ### [SLLD](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/SLLD)
 * [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/SLLD-Slides,-code-and-other-material)
 
-### [LAB](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/Lab Applied Statistics)
+### [LAB](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/LAB)
 * [Slides, code and other material LAB](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/LAB-Slides,-codes-and-other-materials)
