@@ -110,3 +110,18 @@ __ASM2 Calendar:__
 | 15/04  | 14-17       | Introduction to regression models for constrained data                       | Boyl (Aula 2)    |
 | 20/04  | 13.30-15.30 | Beta regression                                                              | Alliata (Aula 1) |
 | 22/04  | 14-17       | Tobit regression                                                             | Boyl (Aula 2)    |
+
+## __LAB__
+
+LAB: Applied Statistics Lab for the Social Sciences. Chiara Seghieri and Valentina Lorenzoni, 10h
+- Second semester: 10.03.2026 - 17.04.2026, 10h (lectures and practicum), 4 weeks.
+
+
+__Lab Calendar:__
+
+| Date   | Time   | Topic (may change according to pace of classes)                              | Location               |
+|--------|--------|------------------------------------------------------------------------------|------------------------|
+| 10/03  | 15-17  | Introduction to the course and to data cleaning                              | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 19/03  | 15-17  | Working with data                                                            | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 24/03  | 14-17  | Developing research question on data and interpreting results                | Via Maffi, L'EMbeDS Lab (Aula 3) |
+| 17/03  | 14-17  | Preparing an abstract                                                        | Via Maffi, L'EMbeDS Lab (Aula 3) |
