@@ -1,0 +1,2 @@
+### Class 1: Introduction to the course and data cleaning
+* [Introduction to data cleaning](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/Lab%20Applied%20Statistics/lab-applied_statistics1.pdf): General information about the course, final exam, and introduction to data cleaning approaches
