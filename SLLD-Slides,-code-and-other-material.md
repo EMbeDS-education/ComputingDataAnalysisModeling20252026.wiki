@@ -58,7 +58,7 @@ _Note_: Materials may be updated and re-uploaded prior to each lecture and pract
 ---
 ## Projects
 ### Oral Presentations Session
-### XXX May XXX, 2026, XXX:00pm onward, likely in L'EMbeDS Lab (Aula 3, Via Maffi) 
+### Fri May 22, 2026, 15:00pm onward, likely in L'EMbeDS Lab (Aula 3, Via Maffi) 
 
 1. Group: NAMES (Allievi SSSA). Modules XXX and XXX. [TITLE](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/FILE.pdf).
 2. ...
@@ -82,7 +82,7 @@ _Some parameters_:
 * Rehearse your presentation to make sure that it fits in the allotted time (and, if you are working in a group, that the transitions between members are smooth).
 
 ### Written Reports 
-### Due date: XXX May XXX, 2026 
+### Due date: Fri June 5, 2026 
 
 1. Group: NAMES (Allievi SSSA). Modules XXX and XXX. [TITLE](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/reports/FILE.pdf).
 2. ...
