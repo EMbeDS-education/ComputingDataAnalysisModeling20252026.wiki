@@ -77,10 +77,10 @@ Results of the Kahoots
 
 # Part 2: Principles of Relational Data Bases (Anna Monreale, 8 hours)
 
-### Classes 1: 
-### Classes 2: 
-### Classes 3:
-### Classes 4:
+### Classes 1: Introduction to Relational Model
+### Classes 2: SQL language: simple queries
+### Classes 3: SQL language: Group by queries
+### Classes 4: SQL queries Excercises and Conceptual and Logial Modelling
 
 
 # Part e: Principles of Graph Data Bases and Advanced Information Retrieval (Paolo Ferragina, 10 hours)
