@@ -89,6 +89,10 @@ Results of the Kahoots
 * [Slides](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/SlidesDB/C.ConceptualModel.pdf)
 * Queries: [Sql file](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/SlidesDB/03-queries.sql)
 
+### Exam for DB:
+* Deadline 15 May 2026
+* Assignement and delivery instructions described [here]()
+
 # Part e: Principles of Graph Data Bases and Advanced Information Retrieval (Paolo Ferragina, 10 hours)
 - TODO
 
