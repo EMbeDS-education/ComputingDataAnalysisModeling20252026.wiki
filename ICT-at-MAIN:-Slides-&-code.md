@@ -78,7 +78,7 @@ Results of the Kahoots
 # Part 2: Principles of Relational Data Bases (Anna Monreale, 8 hours)
 
 ### Classes 1: Introduction to Relational Model
-* Slides: 
+* Slides: [Slides](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/SlidesDB/A.IntroductionToRelationalModel.pdf)
 ### Classes 2: SQL language: simple queries
 * Slides:
 ### Classes 3: SQL language: Group by queries
