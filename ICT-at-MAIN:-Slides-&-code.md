@@ -84,10 +84,10 @@ Results of the Kahoots
 * Queries: [Sql file](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/SlidesDB/01-Queries.sql)
 ### Classes 3: SQL language: Group by queries
 * Slides: same of the previous lecture
-* Queries: [Sql file] (https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/SlidesDB/02-queries.sql)
+* Queries: [Sql file](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/SlidesDB/02-queries.sql)
 ### Classes 4: SQL queries Excercises and Conceptual and Logial Modelling
 * [Slides](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/SlidesDB/C.ConceptualModel.pdf)
-* Queries: [Sql file] (https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/SlidesDB/03-queries.sql)
+* Queries: [Sql file](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/SlidesDB/03-queries.sql)
 
 # Part e: Principles of Graph Data Bases and Advanced Information Retrieval (Paolo Ferragina, 10 hours)
 - TODO
