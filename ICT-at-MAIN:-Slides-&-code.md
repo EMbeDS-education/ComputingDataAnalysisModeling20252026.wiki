@@ -91,7 +91,7 @@ Results of the Kahoots
 
 ### Exam for DB:
 * Deadline 15 May 2026
-* Assignement and delivery instructions described [here]()
+* Assignement and delivery instructions described [here](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ICT/SlidesDB/EXAM-BD2026.pdf)
 
 # Part e: Principles of Graph Data Bases and Advanced Information Retrieval (Paolo Ferragina, 10 hours)
 - TODO
