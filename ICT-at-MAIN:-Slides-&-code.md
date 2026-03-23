@@ -76,7 +76,12 @@ Results of the Kahoots
 
 
 # Part 2: Principles of Relational Data Bases (Anna Monreale, 8 hours)
-- TODO
+
+### Classes 1: 
+### Classes 2: 
+### Classes 3:
+### Classes 4:
+
 
 # Part e: Principles of Graph Data Bases and Advanced Information Retrieval (Paolo Ferragina, 10 hours)
 - TODO
