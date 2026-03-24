@@ -5,3 +5,4 @@
 * [Dataset](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/Lab%20Applied%20Statistics/mensa_esercitazione.dta): dataset for practical application
 * [Codebook](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/Lab%20Applied%20Statistics/codebook_mensa.xlsx): Information about variables in the dataset
 * [Code](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/Lab%20Applied%20Statistics/Script.R): Script for preliminary data cleaning steps
+* [Commented document](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/Lab%20Applied%20Statistics/main.pdf): Commented document guiding the work with R and the proposed data
