@@ -5,8 +5,10 @@
 ### Class 2: Regression models for time-to-event data
 * [Regression models for time-to-event data](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/ASM2_Lecture2.pdf): Introduction to regression models for time-to-event data and to the Cox proportional hazard model
 
+### Class 3: The Cox-proportional hazard model, assumptions and possible extensions
+* [The Cox proportional hazard model](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/ASM2_Lecture3.pdf): Assumptions and extensions of the Cox proportional hazard model
 
 ### Script: 
 * [Kaplan-Meier estimator (Lecture 1)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture1.R)
 * [Cox model (Lecture 2)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture2.R) 
-* [Cox model and competing risk (Lecture 3)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture3.R)
+* [Cox model and competing risk analysis (Lecture 3)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture3.R)
