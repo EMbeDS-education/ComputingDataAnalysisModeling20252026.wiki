@@ -8,6 +8,9 @@
 ### Class 3: The Cox-proportional hazard model, assumptions and possible extensions
 * [The Cox proportional hazard model](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/ASM2_Lecture3.pdf): Assumptions and extensions of the Cox proportional hazard model
 
+### Class 4: Competing rik models
+* [Competing risk models paper](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/scrucca2010_CompetingRisk.pdf)
+
 ### Script: 
 * [Kaplan-Meier estimator (Lecture 1)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture1.R)
 * [Cox model (Lecture 2)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture2.R) 
