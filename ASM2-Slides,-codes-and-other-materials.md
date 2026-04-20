@@ -15,3 +15,4 @@
 * [Kaplan-Meier estimator (Lecture 1)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture1.R)
 * [Cox model (Lecture 2)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture2.R) 
 * [Cox model and competing risk analysis (Lecture 3)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture3.R)
+* [Beta regression (Lecture 5)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture5.R)
