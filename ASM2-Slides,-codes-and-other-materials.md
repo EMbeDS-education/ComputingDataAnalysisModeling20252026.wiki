@@ -11,6 +11,10 @@
 ### Class 4: Competing risk models
 * [Competing risk models paper](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/scrucca2010_CompetingRisk.pdf)
 
+### Class 4: Beta regression
+* [The beta regression model ](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/ASM2_Lecture5.pdf)
+* [Reference paper for the beta regression model ](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/ferrari&cribarineto2004.pdf)
+
 ### Script: 
 * [Kaplan-Meier estimator (Lecture 1)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture1.R)
 * [Cox model (Lecture 2)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture2.R) 
