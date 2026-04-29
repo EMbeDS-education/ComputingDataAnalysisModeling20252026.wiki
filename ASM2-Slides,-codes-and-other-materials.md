@@ -11,12 +11,17 @@
 ### Class 4: Competing risk models
 * [Competing risk models paper](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/scrucca2010_CompetingRisk.pdf)
 
-### Class 4: Beta regression
+### Class 5: Beta regression
 * [The beta regression model ](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/ASM2_Lecture5.pdf)
 * [Reference paper for the beta regression model ](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/ferrari&cribarineto2004.pdf)
+
+### Class 6: The Tobit model
+* [The Tobit model ](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/ASM2_Lecture6.pdf)
+* [Reference paper for the Tobit model ](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/ferrari&cribarineto2004.pdf)
 
 ### Script: 
 * [Kaplan-Meier estimator (Lecture 1)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture1.R)
 * [Cox model (Lecture 2)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture2.R) 
 * [Cox model and competing risk analysis (Lecture 3)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture3.R)
 * [Beta regression (Lecture 5)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture5.R)
+* [Tobit (Lecture 5)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture6.R)
