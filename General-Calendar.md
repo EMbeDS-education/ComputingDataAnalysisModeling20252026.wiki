@@ -110,6 +110,7 @@ __ASM2 Calendar:__
 | 15/04  | 14-17       | Introduction to regression models for constrained data                       | Boyl (Aula 2)    |
 | 20/04  | 13.30-15.30 | Beta regression                                                              | Alliata (Aula 1) |
 | 22/04  | 14-17       | Tobit regression                                                             | Boyl (Aula 2)    |
+| 29/04  | 14-17       | Two-part model and finite mixture                                            | Boyl (Aula TAO)  |
 
 ## __LAB__
 
