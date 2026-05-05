@@ -17,11 +17,15 @@
 
 ### Class 6: The Tobit model
 * [The Tobit model ](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/ASM2_Lecture6.pdf)
-* [Reference paper for the Tobit model ](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/ferrari&cribarineto2004.pdf)
+* [Reference paper for the Tobit model ](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/amemiya1984.pdf)
+
+### Class 7: Two-part models and finite-mixture models
+* [Two-part and finite-mixture models ](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/ASM2_Lecture6.pdf)
 
 ### Script: 
 * [Kaplan-Meier estimator (Lecture 1)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture1.R)
 * [Cox model (Lecture 2)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture2.R) 
 * [Cox model and competing risk analysis (Lecture 3)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture3.R)
 * [Beta regression (Lecture 5)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture5.R)
-* [Tobit (Lecture 5)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture6.R)
+* [Tobit model(Lecture 6)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture6.R)
+* [Two-part model (Lecture 7)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM2/Lecture7.R)
