@@ -6,7 +6,7 @@ This course introduces foundational and advanced methods for the analysis of spa
 In-person attendance is strongly encouraged, as sessions will include hands-on coding components. A remote participation link will be made available.
 
 ## Prerequisites
-Basic knowledge of R and quantitative methods is recommended. No prior background in GIS or spatial analysis is required. Participants are expected to bring their own laptop with a working installation of R and RStudio. Further instructions on required packages will be provided in advance.
+Basic knowledge of R and quantitative methods is recommended. No prior background in GIS or spatial analysis is required. Participants are expected to bring their own laptop with a working installation of R and RStudio. For instructions on required packages, see the dedicated [page](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/wiki/SDA-Preliminary-setup).
 
 ## Lectures Schedule:
 * June 8th, 10-13, Aula 4 Sant'Anna Main Building
