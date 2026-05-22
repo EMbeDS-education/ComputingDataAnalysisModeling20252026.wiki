@@ -58,14 +58,20 @@ _Note_: Materials may be updated and re-uploaded prior to each lecture and pract
 ---
 ## Projects
 ### Oral Presentations Session
-### Fri May 22, 2026, 15:00pm onward, likely in L'EMbeDS Lab (Aula 3, Via Maffi) 
+### Fri May 22, 2026, 15:00pm onward, L'EMbeDS Room (Aula 3, Via Maffi) 
 
-1. Group: NAMES (Allievi SSSA). Modules XXX and XXX. [TITLE](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/FILE.pdf).
-2. ...
-3. Group: NAMES (PhD AI for Society). Modules XXX and XXX. [TITLE](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/FILE.pdf).
-4. ...
+1. Group: Emanuele, Ferrotti, Malavasi (Allievi SSSA). Modules 1 and 2. [Statistical Learning Applications to European Football Data](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/presentation_Emanuele_Ferrotti_Malavasi.pdf).
+2. Group: Giustozzi, Pappalardo, Piccaluga (Allievi SSSA). Module 1. [Do Riders Specialize? Clustering Analysis of Tour de France Riders 1994-2019](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/presentation_Giustozzi_Pappalardo_Piccaluga.pdf).
+3. Group: Giambò, Morotti, Tognari (Allievi SSSA). Module 1. [A Deep Learning Approach to Predict Airline Passengers Satisfaction](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/presentation_Giambo_Morotti_Tognari.pdf).
+4. Group: Bariletti, Grassi (Allievi SSSA). Modules 1 and 2. [Disentangling Mutagenesis from Misdiagnosis in Secondary Lymphomas](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/presentation_Bariletti_Grassi.pdf).
 
-etc.
+Break
+
+5. Group: Chiabrera, Cigna (Allievi SSSA). Modules 1 and 2. [Predicting Financial Distress from ORBIS Data: a Machine Learning Approach](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/presentation_Chiabrera_Cigna.pdf).
+6. Group: Giagnoni, Lugli (UniFi, Allievo SSSA). Modules 1 and 2. [Learning Life Satisfaction](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/presentation_Giagnoni_Lugli.pdf).
+7. Group: Deodati, Pratelli (UniPi). Module 2. [Regularized and Stable Lexical Classification in High-Dimensional Semantic Feature Spaces](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/presentation_Deodati_Pratelli.pdf).
+8. Group: Blando (PhD AI for Society). Modules 1 and 2. [Predicting Firm Distress in High Dimension](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/presentation_Blando.pdf).
+
 
 **Instructions for Oral Presentations**
 
