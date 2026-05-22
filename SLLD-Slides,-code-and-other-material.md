@@ -69,7 +69,7 @@ Break
 
 5. Group: Chiabrera, Cigna (Allievi SSSA). Modules 1 and 2. [Predicting Financial Distress from ORBIS Data: a Machine Learning Approach](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/presentation_Chiabrera_Cigna.pdf).
 6. Group: Giagnoni, Lugli (UniFi, Allievo SSSA). Modules 1 and 2. [Learning Life Satisfaction](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/presentation_Giagnoni_Lugli.pdf).
-7. Group: Deodati, Pratelli (UniPi). Module 2. [Regularized and Stable Lexical Classification in High-Dimensional Semantic Feature Spaces](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/presentation_Deodati_Pratelli.pdf).
+7. Group: Deodati, Pratelli (UniPi). Module 2. [Regularized and Stable Lexical Classification in High-Dimensional Semantic Feature Spaces](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/presentation_Donati_Pratelli.pdf).
 8. Group: Blando (PhD AI for Society). Modules 1 and 2. [Predicting Firm Distress in High Dimension](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SLLD/projects/presentation_Blando.pdf).
 
 
