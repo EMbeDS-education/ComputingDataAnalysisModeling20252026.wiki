@@ -11,8 +11,8 @@ Basic knowledge of R and quantitative methods is recommended. No prior backgroun
 ## Lectures Schedule:
 * June 8th, 10-13, Aula 4 Sant'Anna Main Building
 * June 9th, 10-12, Aula 3 Sant'Anna Main Building
-* June 10th, 14-17, Aula 3 Sant'Anna Main Building
 * June 15th, 11-13, Aula 3 Sant'Anna Main Building
+* June 18th, 14-17, Aula 3 Sant'Anna Main Building, 
 
 <!--
 To download files, right-click on the link, and select 'Save link as'
