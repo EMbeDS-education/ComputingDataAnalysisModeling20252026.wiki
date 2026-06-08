@@ -15,10 +15,15 @@ Basic knowledge of R and quantitative methods is recommended. No prior backgroun
 * June 18th, 14-17, Aula 3 Sant'Anna Main Building, 
 
 
+
+
+
+## Material
+
 To download files, right-click on the link, and select 'Save link as'
 
-
-# Module 1
 ### Class 1: 
+* [Slides](https://mcoronese.github.io/sda-slides/lecture1/lecture1.html#/spatial-data-analysis)
 * [R script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SDA/lecture1.R)
+
 
