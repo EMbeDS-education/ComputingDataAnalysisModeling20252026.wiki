@@ -14,11 +14,11 @@ Basic knowledge of R and quantitative methods is recommended. No prior backgroun
 * June 15th, 11-13, Aula 3 Sant'Anna Main Building
 * June 18th, 14-17, Aula 3 Sant'Anna Main Building, 
 
-<!--
+
 To download files, right-click on the link, and select 'Save link as'
 
 
 # Module 1
 ### Class 1: 
-* [Introduction](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/raw/main/SDA/README.txt)
--->
+* [R script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SDA/lecture1.R)
+
