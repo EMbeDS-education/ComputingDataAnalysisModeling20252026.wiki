@@ -20,7 +20,7 @@ Basic knowledge of R and quantitative methods is recommended. No prior backgroun
 
 ## Material
 
-To download files, right-click on the link, and select 'Save link as'
+To view the slides, just click on the link. To download files R scripts, right-click on the link, and select 'Save link as'.
 
 ### Class 1: 
 * [Slides](https://mcoronese.github.io/sda-slides/lecture1/lecture1.html#/spatial-data-analysis)
