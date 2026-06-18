@@ -34,4 +34,7 @@ To view the slides, just click on the link. To download files R scripts, right-c
 * [Slides](https://mcoronese.github.io/sda-slides/lecture3/lecture3.html#/spatial-data-analysis)
 * [R script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SDA/lecture3.R)
 
+### Class 4: 
+* [R script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/SDA/lecture4.R)
+
 
